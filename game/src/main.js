@@ -1,7 +1,7 @@
 // LETTER TIDE starts a single fixed-step simulation, reads tile and keyboard input, and lets the
 // renderer keep canvas scenery and sharp DOM text in step. ?shot=... instead stages a deterministic
 // screenshot scene, paints it twice, and sets window.__shotReady when the frame is complete.
-import { BEST_KEY, MAX_FRAME, SCREEN_PLAY, SCREEN_TITLE, STEP, TIDE_INTERVAL } from './config.js';
+import { BEST_KEY, MAX_FRAME, SCREEN_END, SCREEN_PLAY, SCREEN_TITLE, STEP, TIDE_INTERVAL } from './config.js';
 import { createRandom } from './random.js';
 import { createGame } from './tide.js';
 import { ACTION_DROP, ACTION_RESTART, ACTION_START, ACTION_SUBMIT, createInput } from './input.js';

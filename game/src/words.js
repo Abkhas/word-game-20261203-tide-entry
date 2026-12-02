@@ -50,7 +50,9 @@ export const WORDS = [
 'bitter','butter','button',
 'balance','emotion','instead','soldier','someone','storage','student','suppose','surface','surgeon',
 'sustain','tobacco','tonight','tourism','traffic',
-'struggle','surprise','surround','transfer','treasure','tropical','umbrella','universe'
+'struggle','surprise','surround','transfer','treasure','tropical','umbrella','universe',
+'wave','sail','tide','sand','surf','foam','dune','gull','crab','fish','ship','wind','rain','star','moon',
+'bluff','shell','beach','coral','pearl','storm','cloud'
 ];
 
 export const WORD_SET = new Set(WORDS);
